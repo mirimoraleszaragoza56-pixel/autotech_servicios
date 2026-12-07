@@ -1,0 +1,11 @@
+.git
+.htaccess
+**/node_modules
+**/dist
+**/.angular
+**/vendor
+**/.env
+backend/autotech-codeigniter/writable/cache/*
+backend/autotech-codeigniter/writable/logs/*
+backend/autotech-codeigniter/writable/session/*
+backend/autotech-codeigniter/writable/debugbar/*
