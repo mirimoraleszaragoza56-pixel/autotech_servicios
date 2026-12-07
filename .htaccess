@@ -1,0 +1,17 @@
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /proyecto-finalu4/
+
+  # Permitir acceso directo al backend CodeIgniter 4 y al bundle compilado
+  RewriteRule ^backend(/.*)?$ - [L]
+  RewriteRule ^frontend/autotech-angular/dist/autotech-angular/browser(/.*)?$ - [L]
+
+  # Servir archivos estáticos del build compilado de Angular (JS, CSS, media)
+  RewriteCond %{DOCUMENT_ROOT}/proyecto-finalu4/frontend/autotech-angular/dist/autotech-angular/browser/$1 -f
+  RewriteRule ^(.+)$ frontend/autotech-angular/dist/autotech-angular/browser/$1 [L]
+
+  # Fallback SPA de Angular Router hacia index.html
+  RewriteRule ^ frontend/autotech-angular/dist/autotech-angular/browser/index.html [L]
+</IfModule>

@@ -1,0 +1,47 @@
+:root {
+  --autotech-navy: #1B2A4A;
+  --autotech-navy-dark: #13203A;
+  --autotech-orange: #C55A11;
+  --autotech-orange-hover: #A84A0C;
+  --autotech-bg: #F4F6F9;
+}
+
+body {
+  background-color: var(--autotech-bg);
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  color: #1F2937;
+}
+
+.bg-navy {
+  background-color: var(--autotech-navy) !important;
+}
+
+.btn-autotech {
+  background-color: var(--autotech-orange);
+  border-color: var(--autotech-orange);
+  color: #ffffff;
+}
+
+.btn-autotech:hover,
+.btn-autotech:focus {
+  background-color: var(--autotech-orange-hover);
+  border-color: var(--autotech-orange-hover);
+  color: #ffffff;
+}
+
+.text-autotech {
+  color: var(--autotech-orange);
+}
+
+.bg-autotech-active {
+  background-color: #C55A11 !important;
+  font-weight: 600;
+}
+
+.badge-recibido { background-color: #6c757d; }
+.badge-en_diagnostico { background-color: #0d6efd; }
+.badge-en_proceso { background-color: #C55A11; }
+.badge-esperando_refaccion { background-color: #d97706; }
+.badge-terminado { background-color: #198754; }
+.badge-entregado { background-color: #0f5132; }
+.badge-cancelado { background-color: #dc3545; }
